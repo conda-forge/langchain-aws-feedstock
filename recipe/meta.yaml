@@ -1,5 +1,5 @@
 {% set name = "langchain-aws" %}
-{% set version = "1.10.2" %}
+{% set version = "1.10.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/langchain_aws-{{ version }}.tar.gz
-  sha256: 5ab0a53a07371dfcacfa1aefbad1b6cdc580a4aa7ca077d11995a3d9f7b72d60
+  sha256: 6cd070a0be60c35b9c470a6d5cb4d4d2e116b27318f253f002b25935c71b79dd
 
 build:
   noarch: python
